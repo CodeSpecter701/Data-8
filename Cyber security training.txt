@@ -1,0 +1,338 @@
+	History Of Linux 
+	UNIX   = 1960'S 
+	LINUX  = 1991'S
+	Open Source = freely available 
+	Where Linux Used !
+
+	SERVER'S
+	PHONES
+	SUPERCOMPUTER'S
+	CYBER SECURITY
+
+
+==================================================================================
+		DAY 2 OF KAI LINUX TRAINING
+
+	1: OPEN SOURCE = NO licence fees, anyone can use it
+	2: Security    = Stronger then windows and also against viruses & malware.
+	3: Servers and Internet = because all over the world 90% + server's runing linux 
+	4: Control & Customization = Full Contorl also we can customized the linux OS
+	5: Cyber Security = Becauze of Ethical Hacking AND mostly cyber sec tools run by Linux
+	6: Career  = we have a good careers and good salary in linux that's why we have to learn .
+
+
+
+
+		 
+	iN depth !
+   Linux security is called "by desing Secure "
+
+   it prevent our OS lINUX from malware and viruses
+
+   
+
+
+
+=====================================================================
+  	    Linux VS window
+
+
+ 1: COST = Linux is freely availabe for evryone
+           while windows is paid no one can used it .
+
+
+
+
+ 2: OPEN SOURCE VS CLOSED SOURCE
+
+   LINUX = open source , source code is publically availabe for everyone
+    WINDOWs = Closed source , limited for user's , fully control by MICROSOFT
+
+ 3: SECURITY
+
+	linux = More secure . strong ownership, file managment strong etc
+     	windows = less security , less managment, have no specail shield for viruses
+
+ 4 : 
+
+===============================================================================
+              DAY 3 OF KALI LINUX FREE TRAINING (BASIC LEVEL)
+
+
+         	TODAY WE ARE GOING TO DISCUSS THE VIRTULIZATION
+
+      THROUGH VIRTULIZATION WE ARE PROVIDING VIRTUALLY ENVIRONMENT TO THE USER FEEL LIKE REAL 
+
+
+ 			WHY VIRTULIZATION ?
+
+
+		
+       HOW TO INSTALL VIRTULIZATION SOFTWARES?
+
+             GO TO GOOGLE THEN SERCH DESIRED SOFTWARE
+
+
+
+        NEVER EVER INSTALL ANY SOFTWARE IN YOUR C DRIVE  
+
+
+
+
+
+
+
+=================================================================================================
+
+
+      Hard worker student's
+
+
+
+       AshRAF
+
+	TEHNIAT FATIMA
+
+	KANWAL
+
+ 	TASNEEM
+ 	
+	QANDEEL
+
+	MALAIKA
+	
+	ZAINAB Khalil
+
+	husnain yousuf
+
+	zaheer altaf
+
+	ahmad rasheed
+	
+	ayesha mustafa
+
+	alishbah amin
+
+	fareeha naveed
+
+	raheem shah
+
+	shayan ahmad
+
+	tayyab ramzan
+
+
+
+
+
+===================================================================================================
+
+
+
+
+		kali linux day 4
+
+
+		we are going to install kali linux ISO in VMware.
+
+
+
+		 4 GB RAM
+
+		Any Virtulzatio Software (VMware , Virtual Box )
+
+
+		Already Created VMware Machine
+
+
+
+
+
+
+
+
+
+
+========================================================================================================================================================
+
+
+
+
+
+
+
+
+		Day 6 Of kali linux Basic level training
+
+
+  Topic "Booting Process Of Kali Linux"
+
+
+		1. 6 major parts of Linux Booting Process
+		
+		2. BIOS.UEFI
+
+
+
+
+
+
+
+
+
+		1. BIOS / UEFI BOOT PROCESS 
+
+
+		BIOS  = basic input output system!
+
+
+		
+			2 Types Of Booting
+
+		1. Cold Boot =
+
+		2. Warm Boot =
+
+
+
+		
+
+ Stage No 2.  GRUB Stage
+
+
+
+ 	RULES OF GRUB 
+
+	1. kERNAL INITRFMS KO LOAD KRNA 
+
+
+	2. boot menu provide 
+
+	3. Command Line Supporting
+
+	4. Chain Loading
+
+
+
+
+
+
+ Stage no 3. Linux Kernal 
+
+
+	Heart Of The Linux 
+
+
+	1. Hardware Abstraction = 
+
+	2. Process Sheduling  = 
+
+	3. Memory Mnagment    = 
+	 
+	4. Device Driver's =
+
+	5.System's Call's  = 
+
+
+
+
+
+
+
+
+
+     		Core Files Proces 
+
+
+		kernal image = /boot/vmlinuz 
+
+		symbol map   = /boot/system.map +
+
+
+
+
+
+
+		Kernal Booting Proces 
+
+
+		1. GRUB loads + initramfs
+
+		2. Kernal Decompress 
+
+		3. Hardware detectection
+
+		4. Root Files Mounting 
+
+		5. Kernal PID1 -----> systemd .
+
+
+
+
+
+
+		PID1 = 1ST PROCESS WHICH RUN BY KERNAL
+
+
+
+		USER SET-UO ENVIRONMENY PROVIDING
+
+
+		GENERAL SERVICES (SSHD,NETWORK,CRON,ETC)
+
+
+
+		
+
+
+			SYSTEMD ?
+
+
+		BRAIN OF BOOTING PROCESS
+
+
+		
+		SIMPLE FLOW OF SYSTEMD!
+
+	SYSTEMD= SERVICES+ BOOTING PROCESS + LOGGERING + RESOURCE SHARING INTERFACE
+
+
+
+
+ 		LAST STAGE "LOGIN PROMPT" ?
+
+
+			CLI = COMMAND LINE INTERFACE
+
+			GUI = GRAPHICAL USER INTERFACE
+
+
+	
+
+
+
+
+		System call repeattaion?
+
+
+
+
+ 		
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+	
